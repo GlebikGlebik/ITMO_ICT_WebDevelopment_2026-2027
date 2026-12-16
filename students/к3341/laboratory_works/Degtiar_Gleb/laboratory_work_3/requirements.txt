@@ -2,3 +2,6 @@ Django==5.2.19
 djangorestframework==3.18.3
 djoser==2.3.5
 mkdocs==1.6.1
+
+psycopg[binary]==3.3.10
+python-dotenv==1.2.4

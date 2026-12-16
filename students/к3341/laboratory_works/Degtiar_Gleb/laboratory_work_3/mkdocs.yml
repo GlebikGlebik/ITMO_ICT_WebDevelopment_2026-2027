@@ -1,3 +1,8 @@
 site_name: ЛР3 — Альпинистский клуб
 nav:
-  - Справочник API: index.md
+  - Руководство по API: index.md
+  - Установка и запуск: start.md
+  - Разбор settings.py: settings.md
+  - Команды: commands.md
+  - Отчёт и модель данных: report.md
+  - Проверка реализации: audit.md
