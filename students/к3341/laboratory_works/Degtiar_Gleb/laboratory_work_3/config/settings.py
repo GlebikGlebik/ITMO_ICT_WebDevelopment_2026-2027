@@ -70,6 +70,9 @@ DATABASES = {
         "PASSWORD": required("POSTGRES_PASSWORD"),
         "HOST": os.getenv("POSTGRES_HOST", "127.0.0.1"),
         "PORT": os.getenv("POSTGRES_PORT", "5432"),
+        "OPTIONS": {
+            "sslmode": "disable",
+        },
     }
 }
 
